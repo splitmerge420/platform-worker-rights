@@ -1,0 +1,1 @@
+# Platform Worker Rights\n\nPlatform Worker Rights - Evidence-based systemic critique.\n\nKeywords: platform, worker, rights\n\nView full investigation: https://ai-labor-truth.manus.space
